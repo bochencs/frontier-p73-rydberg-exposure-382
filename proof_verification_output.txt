@@ -1,0 +1,25 @@
+Half-cell 1 exact residual cost multiplier <= 107/10000000000
+Half-cell 2 exact residual cost multiplier <= 61/10000000000
+Half-cell 3 exact residual cost multiplier <= 63/10000000000
+Half-cell 4 exact residual cost multiplier <= 67/10000000000
+Half-cell 5 exact residual cost multiplier <= 31/5000000000
+Half-cell 6 exact residual cost multiplier <= 59/10000000000
+Half-cell 7 exact residual cost multiplier <= 13/2500000000
+Half-cell 8 exact residual cost multiplier <= 43/10000000000
+Half-cell 9 exact residual cost multiplier <= 19/5000000000
+Half-cell 10 exact residual cost multiplier <= 29/10000000000
+Half-cell 11 exact residual cost multiplier <= 1/400000000
+Half-cell 12 exact residual cost multiplier <= 21/10000000000
+Half-cell 13 exact residual cost multiplier <= 9/5000000000
+Half-cell 14 exact residual cost multiplier <= 1/625000000
+Half-cell 15 exact residual cost multiplier <= 7/5000000000
+Half-cell 16 exact residual cost multiplier <= 13/10000000000
+Half-cell 17 exact residual cost multiplier <= 3/2500000000
+Half-cell 18 exact residual cost multiplier <= 11/10000000000
+Half-cell 19 exact residual cost multiplier <= 11/10000000000
+Half-cell 20 exact residual cost multiplier <= 1/1000000000
+Integer square blocks: 4480
+Reflected terminal value at full clock: 1612325345546357854670641/844129935360000000000000
+Midpoint odd; all shared Bernstein knots continuous
+Separation margin >= 880241/10000000000
+VERIFIED: exposure > 191/50
